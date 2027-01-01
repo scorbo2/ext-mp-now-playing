@@ -24,7 +24,7 @@ extension manager dialog, pick "Now playing" on the "Installed" tab, and hit the
 ### Option 2: manual download and install
 
 You can also manually download the extension jar:
-[ext-mp-now-playing-5.0.0-jar-with-dependencies.jar](http://www.corbett.ca/apps/MusicPlayer/extensions/5.0/ext-mp-now-playing-4.0.0-jar-with-dependencies.jar)
+[ext-mp-now-playing-5.0.0-jar-with-dependencies.jar](http://www.corbett.ca/apps/MusicPlayer/extensions/5.0/ext-mp-now-playing-5.0.0-jar-with-dependencies.jar)
 
 Save it to your ~/.MusicPlayer/extensions directory and restart the application.
 
